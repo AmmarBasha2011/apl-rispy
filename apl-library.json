@@ -1,0 +1,20 @@
+{
+  "name": "rispy",
+  "package": "rispy",
+  "version": "1.0.0",
+  "title": "مكتبة rispy — مكتبة rispy للغة APL للغة APL",
+  "description": "مكتبة rispy للغة APL. كلمات عربية للغة APL تلف حزمة rispy.",
+  "entry": "rispy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rispy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rispy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rispy"
+}
