@@ -3,7 +3,7 @@
  "package": "rispy",
  "version": "1.0.0",
  "title": "مكتبة rispy للغة APL",
- "description": "مكتبة rispy للغة APL. كلمات عربية للغة APL تلف حزمة rispy.",
+ "description": "قراءة ملفات المراجع RIS وكتابتها بأسماء عربية: التحليل والكتابة.",
  "entry": "rispy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
