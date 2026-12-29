@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة rispy للغة APL
 
 مكتبة rispy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rispy`.
